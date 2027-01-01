@@ -1,7 +1,7 @@
 # Hi, I'm Zack
 
 I lead technology and AI teams in ecommerce and supply chain, and I build
-products by directing AI coding agents. Based in Denver. Previously at Shopify
+products by directing AI coding agents. Based in Denver. Previously at Shopify, Trimble
 and Amazon.
 
 ## What I'm building
