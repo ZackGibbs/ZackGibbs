@@ -15,7 +15,7 @@ find it without a subscription, so I built it.
 open-access research.
 [How it was built](https://github.com/ZackGibbs/exercise-program-builder#how-it-was-built).
 
-<a href="https://exercise-program-builder.pages.dev"><img src="https://raw.githubusercontent.com/ZackGibbs/exercise-program-builder/main/docs/screenshot.png" width="520" alt="The strength program builder, showing a training week and a front and back muscle map shaded by weekly sets"></a>
+<a href="https://exercise-program-builder.pages.dev"><img src="https://raw.githubusercontent.com/ZackGibbs/exercise-program-builder/main/docs/screenshot.png" width="640" alt="The strength program builder, showing a training week and a front and back muscle map shaded by weekly sets"></a>
 
 Try it at **https://exercise-program-builder.pages.dev**. No account, no install.
 
